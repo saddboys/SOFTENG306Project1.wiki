@@ -1,3 +1,3 @@
-Welcome to the SOFTENG306Project1 wiki!
-\n
+Welcome to the SOFTENG306Project1 wiki!  
+
 Changelog:
