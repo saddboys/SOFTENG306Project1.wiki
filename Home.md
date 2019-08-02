@@ -9,3 +9,38 @@ Roadmap:
  
 
 Changelog:
+  
+24/7/2019:   
+- Added Gradle to the project.  
+  
+25/7/2019: 
+- Added graph making capabilities using objects, including vertices and edges.   
+- Added a file parser which is able to read input files of the correct format.  
+  
+26/7/2019:   
+- Refactored the existing objects to be less static.  
+  
+27/7/2019:  
+- Implemented toString capability for all existing objects.  
+  
+29/7/2019:  
+- Included the planning documents within the GitHub.  
+
+30/7/2019: 
+- Added better implementation of file input parser.  
+
+31/7/2019:  
+- Changed file input parser to use the Paypal dot parser.  
+
+01/8/2019: 
+- Started implementing the A* algorithm.  
+- Implemented the DFS algorithm for calculating bottom levels of vertices.  
+- Created a few test cases for unit testing of methods, namely the Bottom Level algorithm.  
+- Added method implementations to State class.  
+- Added file output parser.  
+
+02/8/2019: 
+- Added Processor class which calculates correct outputs.
+
+
+03/8/2019: 
