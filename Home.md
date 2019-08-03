@@ -5,7 +5,7 @@ Roadmap:
 0. Test cases for minimal schedule
 1. Implement addVertex for a Processor
 1. Figure out how hashsets work to minimise the amount of work done by removing duplicates, then implementing it.
-2. Implement DFS fucntion and integrae with A*
+2. Implement DFS fucntion and integrate with A*
 3. Create multithreaded code - This requries everyone knowing exactly what the code is doing
 3. Start Visualisation
  
