@@ -1,13 +1,13 @@
 Welcome to the SOFTENG306Project1 wiki!  
   
 Roadmap:
+-1. Update to Intellij 2019.2 . Its 🔥.
 0. Test cases for minimal schedule
 1. Figure out how hashsets work to minimise the amount of work done by removing duplicates, then implementing it.
-1a. Implement ad Processor for a vertex
+1a. Implement addVertex for a Processor
 2. Implement DFS fucntion and integrae with A*
-3. Create multithreaded code - This requries everyone knowing exactly what the code is doing
-
-1. Setup IO and objects
+3a. Create multithreaded code - This requries everyone knowing exactly what the code is doing
+3b. Start Visualisation
  
 
 Changelog:
