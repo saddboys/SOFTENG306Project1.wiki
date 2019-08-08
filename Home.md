@@ -1,9 +1,8 @@
 Welcome to the SOFTENG306Project1 wiki!  
-  
 
-saddboys = Chuyang Chen (cche381)
-raghavgarg32 = Raghav Garg (rgar969)
-
+saddboys = Chuyang Chen (cche381)  
+raghavgarg32 = Raghav Garg (rgar969)  
+ 
 Roadmap:
 1.  Update to Intellij 2019.2 . Its 🔥.
 0. Raghavs' bottom level cost must be accounted for
