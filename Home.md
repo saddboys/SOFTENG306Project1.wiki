@@ -1,7 +1,8 @@
 Welcome to the SOFTENG306Project1 wiki!  
 
 saddboys = Chuyang Chen (cche381)  
-raghavgarg32 = Raghav Garg (rgar969)  
+raghavgarg32 = Raghav Garg (rgar969)
+magnusrand = Magnus Rand (cran263)  
  
 Roadmap:
 1.  Update to Intellij 2019.2 . Its 🔥.
