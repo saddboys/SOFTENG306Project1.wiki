@@ -4,6 +4,7 @@ saddboys = Chuyang Chen (cche381)
 raghavgarg32 = Raghav Garg (rgar969)  
 magnusrand = Magnus Rand (cran263)  
 daltonlim = Dalton Lim (dlim779)
+sabatr = Brian Nguyen (bugn877)
 
 Roadmap:
 1.  Update to Intellij 2019.2 . Its 🔥.
@@ -53,3 +54,8 @@ Changelog:
 
 
 03/8/2019: 
+- Beginning stages of visualisation. 
+- Determining what to display for visualisation.
+
+09/8/2019:
+- Created basic visualisation 
