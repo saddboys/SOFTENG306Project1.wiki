@@ -7,16 +7,10 @@ daltonlim = Dalton Lim (dlim779)
 sabatr = Brian Nguyen (bugn877)
 
 Roadmap:
-1.  Update to Intellij 2019.2 . Its 🔥.
-0. Raghavs' bottom level cost must be accounted for
-2. Test cases for minimal schedule
-1. Start Visualisation
-1. Implement addVertex for a Processor
-1. Figure out how hashsets work to minimise the amount of work done by removing duplicates, then implementing it.
+1. Start Visualisation.
 2. Implement DFS fucntion and integrate with A*
 3. Create multithreaded code - This requries everyone knowing exactly what the code is doing
-3. 
- 
+3. Future optimisations
 
 Changelog:
   
