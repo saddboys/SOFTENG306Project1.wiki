@@ -3,7 +3,7 @@ Welcome to the SOFTENG306Project1 wiki!
 saddboys = Chuyang Chen (cche381)  
 raghavgarg32 = Raghav Garg (rgar969)  
 magnusrand = Magnus Rand (cran263)  
-daltonlim = Dalton Lim (dlim779)
+daltonlim = Dalton Lim (dlim779)  
 sabatr = Brian Nguyen (bugn877)
 
 Roadmap:
