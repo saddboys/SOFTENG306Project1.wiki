@@ -23,8 +23,8 @@ To generate an output, these arguments are mandatory
 
 These arguments are optional
 - `-v`: Visualises the output. Flag argument, i.e. presence means `true` 
-- `-p` <int>:  Determines the number of cores used for execution. Needs positive int value to work
-- `-o` <file name>:  Name the output file. Needs String value to work
+- `-p` <int>:  Determines the number of cores used for execution. Needs positive `int` value to work
+- `-o` <file name>:  Name the output file. Needs `String` value to work
 
 ## Obs
 An output file will always be created. The default location is in the source root and the default name `INPUT`-output.dot.
