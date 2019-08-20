@@ -6,6 +6,11 @@ To use this program, either download the finished jar-file available (here)[inse
     - ```java -jar <jar file>.jar```, or optionaly start the program directly with parameters as below:
     - ```java -jar <jar file>.jar <INPUT.dot> <NUMBER OF PROCESSORS> <OPTIONAL ARGS>```
 
+## Clone with git
+1. Clone the project to you system
+2. Use `javac` to compile the application to a jar file
+3. Use `java` and the aforementioned commands to start the programme 
+
 # Usage
 When the programme is launched without specified parameters you will be greeted by a welcome message and a possibility of inputting commands; these are all the supported options:
 
