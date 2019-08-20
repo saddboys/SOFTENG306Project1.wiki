@@ -52,4 +52,11 @@ Changelog:
 - Determining what to display for visualisation.
 
 09/8/2019:
-- Created basic visualisation 
+- Created basic visualisation
+
+13/08/2019:
+- Added working CLI-parser with error checking
+- Added simple interface for program
+
+14/08/2019:
+- Work on parallelization starts
