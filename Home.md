@@ -1,18 +1,20 @@
-Welcome to the SOFTENG306Project1 wiki!  
+# Welcome to the SOFTENG306 Project1 wiki!  
 
-saddboys = Chuyang Chen (cche381)  
-raghavgarg32 = Raghav Garg (rgar969)  
-magnusrand = Magnus Rand (cran263)  
-daltonlim = Dalton Lim (dlim779)  
-sabatr = Brian Nguyen (bugn877)
+| Github username | University user name |
+|---|---|
+| daltonlim | Dalton Lim (dlim779) | 
+| magnusrand | Magnus Rand (cran263) |
+| raghavgarg32 | Raghav Garg (rgar969) |
+| sabatr | Brian Nguyen (bugn877) |
+| saddboys | Chuyang Chen (cche381) |
 
-Roadmap:
+## Roadmap:
 1. Start Visualisation.
-2. Implement DFS fucntion and integrate with A*
-3. Create multithreaded code - This requries everyone knowing exactly what the code is doing
+2. Implement DFS function and integrate with A*
+3. Create multithreaded code - This requires everyone knowing exactly what the code is doing
 3. Future optimisations
 
-Changelog:
+## Changelog:
   
 24/7/2019:   
 - Added Gradle to the project.  
@@ -46,7 +48,6 @@ Changelog:
 02/8/2019: 
 - Added Processor class which calculates correct outputs.
 
-
 03/8/2019: 
 - Beginning stages of visualisation. 
 - Determining what to display for visualisation.
@@ -60,3 +61,4 @@ Changelog:
 
 14/08/2019:
 - Work on parallelization starts
+- Work on improved combination algorithm of A* and DFS starts
