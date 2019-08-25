@@ -40,4 +40,4 @@ This allows for a more efficient bound of the search space. Our cost estimate, c
 Lorem ipsum
 
 # Visualization
-Lorem ipsum
+Visualization is done using JavaFX.
