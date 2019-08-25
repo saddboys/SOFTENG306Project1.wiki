@@ -20,8 +20,7 @@ Heuristics
 The algorithm that we had decided to go with is DFS. Our algorithm went through the possibilities, layer by layer. The algorithm generated the next possible states and stored them in a stack. Then the algorithm popped the state at the top of the stack and then explored its next possibilities. Through doing this, the algorithm was able to return the most optimal schedule. When determining the optimal schedule, we not only considered the cost of each state but also considered another heuristic, the cost to the bottom level of each vertex. The additional heuristic allows the algorithm to figure out the location of optimal schedule quicker, which results in the algorithm having to go through fewer states and hence be quicker.  
   
 Our implementation of DFS differs from the traditional version of DFS. Instead of going to the greatest depths of the tree and storing the states it goes through in a stack, we stored all the possible following states in the stack. We had implemented both versions of DFS. From implementing the traditional DFS and the one we currently use, we found that it was harder to optimize the traditional one. Being able to view and stack all the possibilities in the stack made it easier for the algorithm to decide whether if it is a good idea to explore those possibilities.
-## Combo
-Lorem ipsum
+
 # Optimisations
 ## Detecting duplicate schedules
 Two schedules which are thought to be copies of one another are not traversed. This is done by first sorting the schedules processors so that the output is standard. Hash Codes can then be utilised to ensure that only the sorted processors are used to identify a schedule. When used alongside hashsets, this makes for quick and easy identification of previously visited nodes.
