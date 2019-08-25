@@ -1,9 +1,15 @@
 # Overview
 [How it all comes together to produce an output]
 
+# Background research.
+Some background research was conducted in to how to approach the problem the project entailed. Despite looking far and wide for research relating to this topic, the only resources we could find related to this task scheduling was the “Task Scheduling for Parallel Systems” by Oliver Sinnen. Here, the same properties such as the cost to bottom level discussed in class were found to be explained in more formal terms. 
+
+
 # Algorithms
 ## A*
-Lorem ipsum
+A Star was one of the avenues which we explored to gain a perspective on its efficiency and relevance to this project. A priority queue, which prioritized level over cost to bottom level was used to order the lists, and decide on the next state to level. Sacrificing memory usage for speed, we thought this was a good candidate for our final implementation. However, problems were soon found with parallelisation
+
+Heuristics 
 ## DFS
 Lorem ipsum
 ## Combo
