@@ -69,7 +69,9 @@
     Graphstream. Version: 1.3  
     Graphstream JavaFX UI. Version: 2.0 Alpha
     Graphstream Core. Version: 2.0-alpha  
+      
     Apache Commons CLI by Maven. Version: 1.4. Retrieved from 
     https://mvnrepository.com/artifact/commons-cli/commons-cli.  
+      
     tilesfx by HanSolo. Version: 1.5.5. Retrieved from 
     https://mvnrepository.com/artifact/eu.hansolo/tilesfx.  
