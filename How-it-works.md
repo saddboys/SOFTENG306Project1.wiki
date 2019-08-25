@@ -4,6 +4,12 @@
 # Background research.
 Some background research was conducted in to how to approach the problem the project entailed. Despite looking far and wide for research relating to this topic, the only resources we could find related to this task scheduling was the “Task Scheduling for Parallel Systems” by Oliver Sinnen. Here, the same properties such as the cost to bottom level discussed in class were found to be explained in more formal terms. 
 
+# Heuristics 
+## Cost to bottom level
+This heuristics was one both found in our research and covered in class. This would be the most optimal cost for the schedule, excluding edge costs. This allowed us to quickly and easily find states within our priority queue which were sub-optimal and prune them as required.
+
+## Current cost
+This heuristic was one which we used in the initial stages of the project, using the current cost of the schedule without preempting the optimal cost. This meant that each schedule would have to be more complete compared to using the cost to bottom level heuristic. Because of this reason, it was ultimately slower and made us consider the cost to bottom level as the best way forward.
 
 # Algorithms
 ## A*
