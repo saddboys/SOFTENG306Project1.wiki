@@ -8,14 +8,14 @@ Lorem ipsum
 Lorem ipsum
 ## Combo
 Lorem ipsum
-##Optimisations
-Detect Duplicate Schedules
+# Optimisations
+## Detect Duplicate Schedules
 Two schedules which are thought to be copies of one another are not traversed. This is done by first sorting the schedules processors so that the output is standard. Hash Codes can then be utilised to ensure that only the sorted processors are used to identify a schedule. When used alongside hashsets, this makes for quick and easy identification of previously visited nodes.
 
-Anticipate Duplicate schedules
+## Anticipate Duplicate schedules
 Within the state generation method, generate states, duplicate schedules are anticipated for a given state. To do so, the processors within a state are recorded to ensure the same vertex is not scheduled onto the same processor. This ensures the final sorted processor schedule is not dupicated.
 
-Stack utilisation
+## Stack utilisation
 Schedules are placed into the stack as soon as they are generated. This ensures that a valid route although not optimal is found as fast as possible.
 By using this stack, we can quickly prune incomplete branches which cannot match the current optimal solution, saving on memory space.
 
