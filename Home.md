@@ -62,3 +62,12 @@
 14/08/2019:
 - Work on parallelization starts
 - Work on improved combination algorithm of A* and DFS starts
+
+## Dependencies
+    JUnit Version: 4.12  
+    Digraph Parser by Paypal Version: 1.0  
+    Graphstream Version: 1.3  
+    Graphstream JavaFX UI Version: 2.0 Alpha
+    Graphstream Core Version: 2.0-alpha  
+    Apache Commons CLI Version: 1.4  
+    tilesfx by Hansolo Version: 1.5.5
