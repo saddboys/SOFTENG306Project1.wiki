@@ -41,5 +41,5 @@ This allows for a more efficient bound of the search space. Our cost estimate, c
 # Parallelization
 Lorem ipsum
 
-# Visualization
-Visualization is done using JavaFX.
+# Visualisation
+Visualisation is done using JavaFX.
