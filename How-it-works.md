@@ -23,14 +23,14 @@ Our implementation of DFS differs from the traditional version of DFS. Instead o
 
 # Optimisations
 ## Detecting duplicate schedules
-Two schedules which are thought to be copies of one another are not traversed. This is done by first sorting the schedules processors so that the output is standard. Hash Codes can then be utilised to ensure that only the sorted processors are used to identify a schedule. When used alongside hashsets, this makes for quick and easy identification of previously visited nodes.
+Two schedules which are thought to be copies of one another are not traversed. This is done by first sorting the schedules processors so that the output is standardised and unique. Hash codes can then be utilised to ensure that only the sorted processors are used to identify a schedule. When used alongside hashsets, this makes for quick and easy identification of previously visited nodes.
 
 ## Anticipating duplicate schedules
-Within the state generation method, generate states, duplicate schedules are anticipated for a given state. To do so, the processors within a state are recorded to ensure the same vertex is not scheduled onto the same processor. This ensures the final sorted processor schedule is not dupicated.
+Within the state generation method, generate states, duplicate schedules are anticipated for a given state. To do so, the processors within a state are recorded to ensure the same vertex is not scheduled onto the same processor. This ensures the resultant schedule is not duplicated multiple times.
 
 ## Stack utilisation
 Schedules are placed into the stack as soon as they are generated. This ensures that a valid route although not optimal is found as fast as possible.
-By using this stack, we can quickly prune incomplete branches which cannot match the current optimal solution, saving on memory space.
+By using this stack, we can quickly prune incomplete branches which cannot match the current optimal solution, saving both time and memory.
 
 Schedule generator
 A greedy algorithm is utilised to create a schedule. 
