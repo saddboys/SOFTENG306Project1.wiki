@@ -7,7 +7,7 @@ Some background research was conducted in to how to approach the problem the pro
 
 # Algorithms
 ## A*
-A Star was one of the avenues which we explored to gain a perspective on its efficiency and relevance to this project. A priority queue, which prioritized level over cost to bottom level was used to order the lists, and decide on the next state to level. Sacrificing memory usage for speed, we thought this was a good candidate for our final implementation. However, problems were soon found with parallelisation
+A Star was one of the avenues which we explored to gain a perspective on its efficiency and relevance to this project. A priority queue, which prioritized level over cost to bottom level was used to order the lists, and decide on the next state to level. Sacrificing memory usage for speed, we thought this was a good candidate for our final implementation. However, problems were soon found with parallelisation, with the max heap implementation found within java complicating concurrent access and ultimately how fast the algorithm could function. Furthermore, a priority queue is reordered every time an element is removed or added. This added to the overhead of our application and although theoretically faster than DFS, we found that this was not the case.
 
 Heuristics 
 ## DFS
