@@ -66,4 +66,4 @@
 # Code Information
 ## Output
 As the algorithm runs, it updates the Vertex objects with best times/processors. Once an output is desired, the Vertex class contains a method which converts the vertex objects to a correct output string line. The Edge and Graph classes contain similar methods for the exact same purpose. 
-These methods are called by the OutputCreator class, which handles putting the strings together in a output file of the correct format.
+These methods are called by the OutputCreator class, which handles putting the strings together in an output file of the correct format.
