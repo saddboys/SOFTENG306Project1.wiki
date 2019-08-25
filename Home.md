@@ -63,6 +63,21 @@
 - Work on parallelization starts
 - Work on improved combination algorithm of A* and DFS starts
 
+20/08/2019
+- Improve State hashcodes for better performance
+- Improve visualisation of graph 
+- Change continuous CLI back to normal CLI
+- First parallelization implemented
+
+23/08/2019
+- Add timer tile to GUI
+- Improve parallelization and DFS performance
+
+25/08/2019
+- Merge all features into one final package
+- Clean up code and documentation
+- Create final release
+ 
 ## Dependencies
     JUnit. Version: 4.12  
     Digraph Parser by Paypal. Version: 1.0  
