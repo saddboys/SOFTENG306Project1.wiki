@@ -1,6 +1,7 @@
 # Git
 ## Branches
 We follow the Git Feature Branch Workflow on Git. This basically means the each feature or fix should be implemented on a new branch, branches shouldn't be too broad in their field and code should not be pushed directly to master. 
+Most branches have been archived and can be viewed by navigating to "Switch branches/tags" and viewing the archived branch by looking at the tag archive/<branch-name>
 ## Commit Messages
 Commit messages should be informative and explain what has been done in a short coherent way, and, if necessary, also mention why it has been done. The message should be written in imperative, and if linked to an issue the issue should be tagged. 
 # Code
