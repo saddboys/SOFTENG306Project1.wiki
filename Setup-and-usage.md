@@ -1,5 +1,5 @@
 # Setup
-To use this program, either download the finished jar-file available (here)[insert link to jar download here], or clone the project to you system using git. 
+To use this program, either download the finished jar-file available [here](https://github.com/saddboys/SOFTENG306Project1/releases/tag/v1.0), or clone the project to you system using git. 
 
 ## Jar file
 1. Open the command line and navigate to the source folder of the downloaded jar file
