@@ -37,7 +37,7 @@ For every node which is able to be traversed (all previous dependencies are fulf
 This allows for a more efficient bound of the search space. Our cost estimate, cost to the bottom level provide us with an underestimate of a schedules cost. This allows us to ignore any partial schedule that has a cost estimate equal to or greater than the known cost. By utilising this, we can greatly reduced the size of out stack.
 
 # Parallelization
-Lorem ipsum
+The DFS algorithm was modified to enable multiple threads to concurrently access the stack, get there state at the top of the stack, generate the possibilities, update the stack and prune as required.
 
 # Visualisation
 Visualisation is done using JavaFX.
