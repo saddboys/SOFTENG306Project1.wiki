@@ -6,7 +6,8 @@ Commit messages should be informative and explain what has been done in a short 
 # Code
 ## Comments
 Java-doc comments should be used to explain overall functionality of classes and functions where it’s not trivial. 
-Inline comments should provide useful information about specific statements or blocks of code. They should be Capitalized and have a space after before the first character. 
+
+Inline comments should provide useful information about specific statements or blocks of code. They should be Capitalized and have a space before the first character. 
 ## Function and Class names
 Function names are written in dromedaryCase and the name should explain what the function does. Class names are written in CamelCase.
 ## Testing
